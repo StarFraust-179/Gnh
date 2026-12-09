@@ -1,0 +1,6 @@
+{
+  "name": "Hunt & Peck Hive",
+  "description": "Autonomous local-first research and retrieval swarm dashboard for Android phones.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

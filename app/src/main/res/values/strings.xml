@@ -1,0 +1,15 @@
+<resources>
+    <string name="app_name">Hunt &amp; Peck Hive</string>
+    <string name="nav_hive">Hive</string>
+    <string name="nav_drop_zone">Drop Zone</string>
+    <string name="nav_morals_pace">Morals &amp; Pace</string>
+    <string name="nav_audit">Audit</string>
+    <string name="hive_subtitle">Local-First Research &amp; Retrieval Swarm</string>
+    <string name="target_box_label">Subject, Item, File, or Video to Hunt Online</string>
+    <string name="target_box_placeholder">e.g. open source solar inverter pdf, voyager video, linux kernel notes</string>
+    <string name="task_id_label">Task ID</string>
+    <string name="start_hunt">Start Hunt</string>
+    <string name="pause_hunt">Pause Hunt</string>
+    <string name="resume_hunt">Resume Hunt</string>
+    <string name="create_nmt_bundle">Create NMT Sync Bundle</string>
+</resources>
